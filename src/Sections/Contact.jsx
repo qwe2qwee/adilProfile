@@ -68,6 +68,7 @@ const Contact = ({ language }) => {
           src="/assets/terminal.png"
           alt="terminal"
           className="absolute inset-0 min-h-screen"
+          loading="lazy"
         />
         <div className="contact-container">
           <h3 className="head-text"> {ontactLable.formLabel[language]}</h3>

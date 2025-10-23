@@ -1,10 +1,11 @@
 import { useGLTF } from "@react-three/drei";
+import { useMemo } from "react";
 
 export function HackerRoom(props) {
   const { nodes, materials } = useGLTF("/models/coffee.glb");
 
-  // Collect all geometries into an array for iteration
-  const geometryKeys = [
+  // Memoize geometry keys to prevent recreation on every render
+  const geometryKeys = useMemo(() => [
     "defaultMaterial",
     "defaultMaterial_1",
     "defaultMaterial_2",
@@ -49,7 +50,7 @@ export function HackerRoom(props) {
     "defaultMaterial_41",
     "defaultMaterial_42",
     "defaultMaterial_43",
-  ];
+  ], []);
 
   return (
     <group {...props} dispose={null}>

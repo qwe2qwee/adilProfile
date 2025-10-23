@@ -26,6 +26,7 @@ const About = ({ language }) => {
               src="/assets/grid1.png"
               alt="grid1"
               className="w-full sm:h-[276px] h-fit object-contain"
+              loading="lazy"
             />
             <div>
               <p className="grid-headtext">{translations[language].intro}</p>
@@ -42,6 +43,7 @@ const About = ({ language }) => {
               src="assets/grid11.png"
               alt="grid-2"
               className="w-full sm:h-[276px] h-fit object-contain"
+              loading="lazy"
             />
 
             <div>
@@ -120,6 +122,7 @@ const About = ({ language }) => {
               src="assets/grid3.png"
               alt="grid-3"
               className="w-full sm:h-[266px] h-fit object-contain"
+              loading="lazy"
             />
 
             <div>
@@ -139,6 +142,7 @@ const About = ({ language }) => {
               src="assets/grid4.png"
               alt="grid-4"
               className="w-full md:h-[126px] sm:h-[276px] h-fit object-cover sm:object-top"
+              loading="lazy"
             />
 
             <div className="space-y-2">
