@@ -76,7 +76,7 @@ const Contact = ({ language }) => {
           </p>
           <form
             ref={formRef}
-            onSubmit={handleChange}
+            onSubmit={handleSubmit}
             className="mt-10 flex flex-col space-y-5"
           >
             <label className="space-y-3">
